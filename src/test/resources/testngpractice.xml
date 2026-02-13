@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="testngpractice">
+	<test name="tetngpracticetest">
+		<classes>
+			<class name="com.TestNGPractice.Testngclass1"></class>
+
+		</classes>
+	</test>
+	<test name="tetngpracticetest2">
+		<classes>
+			<class name="com.TestNGPractice.Tstngclass2"></class>
+		</classes>
+
+	</test>
+</suite>
